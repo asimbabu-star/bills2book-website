@@ -6,330 +6,116 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="stylesheet" href="fonts/fonts.css">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bills2Book – GST billing and accounts for Indian businesses</title>
-<meta name="description" content="Bills2Book is keyboard-first GST billing, stock and accounting software for Indian traders and manufacturers. Windows app, works offline, 30-day free trial.">
+<title>Bills2Book – Coming soon</title>
+<meta name="description" content="Bills2Book, keyboard-first GST billing and accounts software for Indian businesses, is being improved and will be back soon.">
 <link rel="icon" type="image/png" href="images/favicon.png">
-<meta property="og:title" content="Bills2Book – GST billing and accounts">
+<meta property="og:title" content="Bills2Book – Coming soon">
 <meta property="og:image" content="images/logo-256.png">
 <style>
-/* Bills2Book site – colours taken from the logo: bill (cyan → cobalt), the "2" (teal), the book (deep cobalt), name (navy) */
 :root{
   --ink:#111a35; --muted:#56627a; --cobalt:#2b55d8; --cobalt-d:#1f3fae; --cyan:#19a7d4; --teal:#1fbf95; --teal-d:#118a6b;
   --paper:#f5f7fb; --line:#dde3ef; --white:#fff;
   --head:'Sora',system-ui,sans-serif; --body:'Noto Sans',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.6;font-size:17px}
+body{font-family:var(--body);color:var(--ink);background:linear-gradient(180deg,var(--paper) 0%,#fff 70%);line-height:1.6;font-size:17px;min-height:100vh;display:flex;flex-direction:column}
 img{max-width:100%;height:auto;display:block}
-a{color:inherit}
+a{color:var(--cobalt)}
 :focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-h1,h2,h3{font-family:var(--head);line-height:1.15;letter-spacing:-.01em}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent}
-.btn-p{background:var(--cobalt);color:#fff}
-.btn-p:hover{background:var(--cobalt-d)}
-.btn-o{border-color:var(--line);background:#fff;color:var(--ink)}
-.btn-o:hover{border-color:var(--cobalt)}
-
-/* header */
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:32px;height:70px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--head);font-weight:800;font-size:22px;color:var(--ink)}
-.brand img{width:40px;height:auto}
-.brand b{color:var(--teal-d);font-weight:800}
-.nav ul{display:flex;gap:26px;list-style:none;margin-left:auto;font-weight:500;font-size:15.5px}
-.nav ul a{text-decoration:none;color:var(--muted)}
-.nav ul a:hover{color:var(--cobalt)}
-.nav .btn{padding:10px 18px;font-size:15px}
-
-/* hero: a bill going into the book (the app) */
-.hero{background:linear-gradient(180deg,var(--paper) 0%,#fff 100%);padding:64px 0 40px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
-h1{font-size:clamp(36px,4.6vw,56px);font-weight:800;margin-bottom:20px}
-.lead{font-size:19px;color:var(--muted);max-width:30em;margin-bottom:28px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;list-style:none;font-size:15px;color:var(--muted)}
-.facts li{display:flex;gap:8px;align-items:center}
-.facts li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal)}
-.stage{position:relative;padding:0 0 70px 40px}
-.window{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 30px 70px -20px rgba(17,26,53,.35);overflow:hidden}
-.window-bar{height:30px;background:var(--ink);display:flex;align-items:center;gap:6px;padding:0 12px}
-.window-bar i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.3)}
-.window-bar span{color:#c9d3ea;font-size:12px;margin-left:8px}
-.bill{position:absolute;left:0;bottom:0;width:46%;background:#fff;border-radius:10px 10px 0 0;box-shadow:0 20px 40px -12px rgba(17,26,53,.4);transform:rotate(-4deg);padding:12px 12px 22px;
-  --z:12px;-webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - var(--z)) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/calc(2*var(--z)) var(--z) repeat-x;
-          mask:linear-gradient(#000,#000) top/100% calc(100% - var(--z)) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/calc(2*var(--z)) var(--z) repeat-x}
-.bill::before{content:"";display:block;height:5px;border-radius:3px;margin-bottom:10px;background:linear-gradient(90deg,var(--cyan),var(--cobalt))}
-.bill img{border-radius:4px;border:1px solid var(--line)}
-.bill p{font-size:12.5px;color:var(--muted);margin-top:8px}
-.bill p b{color:var(--ink)}
-@media (prefers-reduced-motion:no-preference){
-  .bill{animation:file 900ms cubic-bezier(.2,.8,.2,1) 300ms both}
-  @keyframes file{from{transform:translate(-30px,40px) rotate(-12deg);opacity:0}to{transform:rotate(-4deg);opacity:1}}
-}
-
-/* real screens */
-section{padding:84px 0}
-.head{max-width:700px;margin-bottom:34px}
-.head h2{font-size:clamp(28px,3.2vw,40px);font-weight:800;margin-bottom:12px}
-.head p{color:var(--muted);font-size:18px}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.tab{font:inherit;font-size:15px;font-weight:600;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
-.tab:hover{border-color:var(--cobalt)}
-.tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
-.tab kbd{font-family:var(--body);font-size:12px;font-weight:600;border:1px solid currentColor;border-radius:5px;padding:0 6px;opacity:.75}
-.shot{display:grid;grid-template-columns:1fr 290px;gap:28px;align-items:start}
-.shot .window img{width:100%;height:auto;aspect-ratio:1336/655;background:var(--paper)}
-.shot figcaption h3{font-size:22px;margin-bottom:8px}
-.shot figcaption p{color:var(--muted);font-size:16px}
-.shot figcaption .real{margin-top:16px;font-size:14px;color:var(--muted);border-left:3px solid var(--teal);padding-left:12px}
-
-/* features */
-.alt{background:var(--paper)}
-.groups{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-.group h3{font-size:20px;padding-bottom:12px;margin-bottom:6px;border-bottom:2px solid var(--ink)}
-.group ul{list-style:none}
-.group li{padding:12px 0;border-bottom:1px solid var(--line)}
-.group li b{display:block;font-weight:600}
-.group li span{color:var(--muted);font-size:15.5px}
-
-/* keys */
-.keys{background:var(--ink);color:#fff}
-.keys .head p{color:#b8c3dd}
-.keygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12);border-radius:12px;overflow:hidden}
-.k{background:var(--ink);padding:18px 20px;display:flex;flex-direction:column;gap:8px}
-.k kbd{align-self:flex-start;font-family:var(--head);font-weight:700;font-size:15px;color:var(--ink);background:#fff;border-radius:7px;padding:4px 11px;box-shadow:0 3px 0 var(--teal)}
-.k span{color:#d3dbef;font-size:15.5px}
-.keys .after{margin-top:18px;color:#b8c3dd;font-size:15px}
-
-/* download */
-.dl{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:stretch}
-.dl-main{border:2px solid var(--ink);border-radius:16px;padding:32px}
-.dl-main h3{font-size:24px;margin-bottom:6px}
-.dl-main p{color:var(--muted);margin-bottom:22px}
-.dl-main ol{margin:22px 0 0 20px;color:var(--muted);font-size:15.5px}
-.dl-main ol li{padding:3px 0}
-.trial{border-radius:16px;padding:32px;background:linear-gradient(140deg,var(--cobalt) 0%,var(--cyan) 70%,var(--teal) 100%);color:#fff}
-.trial h3{font-size:24px;margin-bottom:12px}
-.trial ul{list-style:none}
-.trial li{padding:7px 0;border-bottom:1px solid rgba(255,255,255,.25)}
-.trial .phone{margin-top:18px;font-size:15px;opacity:.92}
-
-/* contact + footer */
-.contact{display:grid;grid-template-columns:1fr 2fr;gap:28px}
-.contact div{border-top:2px solid var(--ink);padding-top:14px}
-.contact h3{font-size:16px;margin-bottom:6px}
-.contact p{color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:14.5px}
-.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;align-items:center}
-.foot a{color:var(--cobalt)}
-.tm{margin-top:14px;font-size:13px}
-
-@media(max-width:920px){
-  .hero-grid,.shot,.dl{grid-template-columns:1fr}
-  .groups,.contact{grid-template-columns:1fr}
-  .keygrid{grid-template-columns:repeat(2,1fr)}
-  .nav ul{display:none}
-  .nav .btn{margin-left:auto}
-  .stage{padding-left:22px}
-}
-@media(max-width:520px){
-  body{font-size:16px}
-  .wrap{padding:0 16px}
-  .keygrid{grid-template-columns:1fr}
-  .bill{width:58%}
-  section{padding:60px 0}
-}
+h1{font-family:var(--head);font-weight:800;line-height:1.15;letter-spacing:-.01em;font-size:clamp(34px,5vw,54px);margin-bottom:18px}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:48px 24px}
+.card{max-width:640px;text-align:center}
+.logo{width:140px;margin:0 auto 28px}
+.badge{display:inline-block;background:#e6f7f2;color:var(--teal-d);font-weight:600;font-size:14px;padding:6px 16px;border-radius:999px;margin-bottom:20px;border:1px solid #bfeadd}
+.lead{font-size:19px;color:var(--muted);margin-bottom:28px}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px;font-size:16px;color:var(--muted)}
+.box b{color:var(--ink)}
+.shots{max-width:1160px;margin:0 auto;padding:8px 24px 56px}
+.shots h2{font-family:var(--head);font-weight:800;font-size:clamp(24px,3vw,32px);text-align:center;margin-bottom:6px}
+.shots .sub{text-align:center;color:var(--muted);margin-bottom:28px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
+.shot{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(17,26,53,.06)}
+.shot .bar{display:flex;align-items:center;gap:6px;padding:9px 14px;background:var(--paper);border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.shot .bar i{width:10px;height:10px;border-radius:50%;background:#cfd6e6;display:block}
+.shot .bar span{margin-left:8px}
+.shot a{display:block}
+.shot img{width:100%;height:auto}
+.shot figcaption{padding:14px 18px 18px;font-size:15px;color:var(--muted)}
+.shot figcaption b{display:block;font-family:var(--head);color:var(--ink);font-size:17px;margin-bottom:4px}
+footer{padding:22px 24px;text-align:center;font-size:14.5px;color:var(--muted);border-top:1px solid var(--line);background:#fff}
+footer a{margin:0 10px;color:var(--muted)}
+footer a:hover{color:var(--cobalt)}
 </style>
 </head>
 <body>
-
-<header>
-  <nav class="wrap nav" aria-label="Main">
-    <a href="#" class="brand"><img src="images/logo-mark.png" alt="" width="40" height="30"><span>Bills<b>2</b>Book</span></a>
-    <ul>
-      <li><a href="#screens">Screens</a></li>
-      <li><a href="#features">Features</a></li>
-      <li><a href="#keys">Keyboard</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <a href="#download" class="btn btn-p">Free trial</a>
-  </nav>
-</header>
-
 <main>
-<div class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <h1>From every bill to finished books.</h1>
-      <p class="lead">Make a GST bill and Bills2Book posts it to the ledgers, stock and GST returns by itself. Fast, keyboard-first accounting for Indian traders and manufacturers.</p>
-      <div class="cta">
-        <a href="#download" class="btn btn-p">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-          Download free trial
-        </a>
-        <a href="#screens" class="btn btn-o">See the real screens</a>
-      </div>
-      <ul class="facts">
-        <li>30 days free</li><li>Works offline</li><li>Books stay on your PC</li>
-      </ul>
-    </div>
-    <div class="stage">
-      <div class="window">
-        <div class="window-bar"><i></i><i></i><i></i><span>Bills2Book – Home</span></div>
-        <img src="images/screen-home.webp" width="1336" height="655" alt="Bills2Book Home screen with the month's sales, purchase, cash, bank, money to receive and to pay, and the last entries">
-      </div>
-      <div class="bill" aria-hidden="true">
-        <img src="images/screen-bill.webp" width="1052" height="430" alt="">
-        <p><b>Sale bill S/2218</b> – GST worked out on every line</p>
-      </div>
+  <div class="card">
+    <img class="logo" src="images/logo-256.png" alt="Bills2Book" width="140" height="140">
+    <span class="badge">Coming soon</span>
+    <h1>We are making Bills2Book better</h1>
+    <p class="lead">Bills2Book, our keyboard-first GST billing and accounts software for Indian businesses, is being polished before its public launch. The website will be back soon.</p>
+    <div class="box">
+      <p><b>Already using Bills2Book?</b> Nothing changes for you. Your app, your data and your updates keep working as before.</p>
+      <p style="margin-top:10px">Questions? Write to <a href="mailto:support@bills2book.in">support@bills2book.in</a></p>
     </div>
   </div>
-</div>
-
-<section id="screens">
-  <div class="wrap">
-    <div class="head">
-      <h2>What you see is the app</h2>
-      <p>These are real screens of Bills2Book with sample data – no mock-ups. Pick a screen.</p>
-    </div>
-    <div class="tabs" role="tablist" aria-label="App screens">
-      <button class="tab" role="tab" aria-selected="true" aria-controls="shot" id="t-home" data-k="home">Home</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="shot" id="t-sale" data-k="sale" tabindex="-1">Sale bill <kbd>F8</kbd></button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="shot" id="t-gstr3b" data-k="gstr3b" tabindex="-1">GSTR-3B</button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="shot" id="t-ledger" data-k="ledger" tabindex="-1">Ledger <kbd>Alt+L</kbd></button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="shot" id="t-stock" data-k="stock" tabindex="-1">Stock <kbd>Alt+S</kbd></button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="shot" id="t-lan" data-k="lan" tabindex="-1">Multi-User</button>
-    </div>
-    <figure class="shot" id="shot" role="tabpanel" aria-labelledby="t-home">
-      <div class="window">
-        <div class="window-bar"><i></i><i></i><i></i><span id="shotBar">Bills2Book – Home</span></div>
-        <img id="shotImg" src="images/screen-home.webp" width="1336" height="655" alt="">
-      </div>
-      <figcaption>
-        <h3 id="shotH">Home</h3>
-        <p id="shotP"></p>
-        <p class="real">Screens may change a little from version to version. The data shown is sample data with made-up names and GSTINs.</p>
-      </figcaption>
+</main>
+<section class="shots" aria-labelledby="shotsH">
+  <h2 id="shotsH">A look inside Bills2Book</h2>
+  <p class="sub">Real screens with sample data. Click a picture to see it full size.</p>
+  <div class="grid">
+    <figure class="shot">
+      <div class="bar"><i></i><i></i><i></i><span>Bills2Book – Home</span></div>
+      <a href="images/screen-home.webp"><img src="images/screen-home.webp" loading="lazy" alt="Bills2Book Home screen with sample data"></a>
+      <figcaption><b>Home</b>The month at a glance: sales, purchase, cash and bank, money to receive and to pay, GST to pay and your last entries.</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="bar"><i></i><i></i><i></i><span>Bills2Book – Sale</span></div>
+      <a href="images/screen-sale.webp"><img src="images/screen-sale.webp" loading="lazy" alt="Bills2Book Sale bill screen with sample data"></a>
+      <figcaption><b>Sale bill</b>Pick the party and items; GST, place of supply, HSN and stock are filled in for you.</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="bar"><i></i><i></i><i></i><span>Bills2Book – GSTR-3B</span></div>
+      <a href="images/screen-gstr3b.webp"><img src="images/screen-gstr3b.webp" loading="lazy" alt="Bills2Book GSTR-3B screen with sample data"></a>
+      <figcaption><b>GSTR-3B</b>Worked out from your bills and purchases, table by table, with JSON, Excel and PDF for filing.</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="bar"><i></i><i></i><i></i><span>Bills2Book – Ledger</span></div>
+      <a href="images/screen-ledger.webp"><img src="images/screen-ledger.webp" loading="lazy" alt="Bills2Book Ledger screen with sample data"></a>
+      <figcaption><b>Ledger</b>Any party's account with the running balance, bill-wise view, and Excel / PDF / e-mail.</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="bar"><i></i><i></i><i></i><span>Bills2Book – Stock Summary</span></div>
+      <a href="images/screen-stock.webp"><img src="images/screen-stock.webp" loading="lazy" alt="Bills2Book Stock Summary screen with sample data"></a>
+      <figcaption><b>Stock summary</b>Opening, purchase, sale, returns and closing for every item, with average cost and gross profit.</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="bar"><i></i><i></i><i></i><span>Bills2Book – Trial Balance</span></div>
+      <a href="images/screen-tb.webp"><img src="images/screen-tb.webp" loading="lazy" alt="Bills2Book Trial Balance screen with sample data"></a>
+      <figcaption><b>Trial Balance</b>Opening, debit, credit and closing for every group, with a check that both sides tally.</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="bar"><i></i><i></i><i></i><span>Bills2Book – Balance Sheet</span></div>
+      <a href="images/screen-bs.webp"><img src="images/screen-bs.webp" loading="lazy" alt="Bills2Book Balance Sheet screen with sample data"></a>
+      <figcaption><b>Balance Sheet</b>Your financial position in a simple layout, ready to print or export.</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="bar"><i></i><i></i><i></i><span>Bills2Book – Payment Reminders</span></div>
+      <a href="images/screen-remind.webp"><img src="images/screen-remind.webp" loading="lazy" alt="Bills2Book Payment Reminders screen with sample data"></a>
+      <figcaption><b>Payment Reminders</b>Overdue bills party by party, interest on late payment and a one-click WhatsApp reminder.</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="bar"><i></i><i></i><i></i><span>Bills2Book – Multi-User (LAN)</span></div>
+      <a href="images/screen-lan.webp"><img src="images/screen-lan.webp" loading="lazy" alt="Bills2Book Multi-User screen with sample data"></a>
+      <figcaption><b>Multi-User</b>One Main PC keeps the books. Other PCs find it on the network and open any company.</figcaption>
     </figure>
   </div>
 </section>
-
-<section id="features" class="alt">
-  <div class="wrap">
-    <div class="head">
-      <h2>Everything from the bill to the return</h2>
-      <p>Built by a tax practice that prepares GST and income tax work for businesses every day.</p>
-    </div>
-    <div class="groups">
-      <div class="group">
-        <h3>Billing and stock</h3>
-        <ul>
-          <li><b>GST bills</b><span>CGST + SGST inside the state, IGST outside – worked out for every line and rounded right.</span></li>
-          <li><b>Quotation to bill</b><span>Enquiry, quotation, proforma and sales order turn into the bill in one step.</span></li>
-          <li><b>e-Invoice and e-Way Bill</b><span>IRN, QR code and e-Way Bill from the bill, with your own API account.</span></li>
-          <li><b>Stock that keeps itself</b><span>Items, HSN, units, godowns and batches move with every sale and purchase.</span></li>
-          <li><b>Share and remind</b><span>Print, PDF, WhatsApp or e-mail bills, and remind parties of overdue bills.</span></li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3>GST returns</h3>
-        <ul>
-          <li><b>GSTR-1 and GSTR-3B</b><span>Ready from your bills, with JSON and Excel for the GST portal.</span></li>
-          <li><b>Match with GSTR-2B</b><span>See which supplier bills are on the portal, missing, or have a different amount.</span></li>
-          <li><b>Download from the portal</b><span>Get GSTR-1, 2A, 2B and 3B with your OTP through your own GST API account.</span></li>
-          <li><b>GSTIN search</b><span>Type a GSTIN and the party's name, address and status fill in.</span></li>
-          <li><b>Year-end</b><span>GSTR-9 figures, ITC reversal and RCM in one place.</span></li>
-        </ul>
-      </div>
-      <div class="group">
-        <h3>Books and office</h3>
-        <ul>
-          <li><b>Complete books</b><span>Ledgers, day book, trial balance, profit and loss, balance sheet and bank reconciliation.</span></li>
-          <li><b>Several PCs, one set of books</b><span>The Main PC keeps the books; up to 2 other PCs find it and work on the same company.</span></li>
-          <li><b>Monthly pack for your CA</b><span>Reports, GST files and a locked data copy for your accountant every month.</span></li>
-          <li><b>Bring your old data</b><span>Import masters and entries from your old accounting software (its XML or Excel export), and GST Excel or JSON files.</span></li>
-          <li><b>Your data stays yours</b><span>Books are kept locked on your own PC, with a copy every day.</span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="keys" class="keys">
-  <div class="wrap">
-    <div class="head">
-      <h2>Keep your hands on the keyboard</h2>
-      <p>Tab and Enter move to the next box, Esc goes back. The keys below work out of the box.</p>
-    </div>
-    <div class="keygrid">
-      <div class="k"><kbd>F8</kbd><span>New sale bill</span></div>
-      <div class="k"><kbd>F9</kbd><span>New purchase</span></div>
-      <div class="k"><kbd>F6</kbd><span>Receipt</span></div>
-      <div class="k"><kbd>F5</kbd><span>Payment</span></div>
-      <div class="k"><kbd>Alt+A</kbd><span>Save the entry</span></div>
-      <div class="k"><kbd>Ctrl+K</kbd><span>Search screens, parties and bills</span></div>
-      <div class="k"><kbd>F3</kbd><span>Change company</span></div>
-      <div class="k"><kbd>Esc</kbd><span>Go back one step</span></div>
-    </div>
-    <p class="after">Used to other keys? Change any of them in Settings → Shortcut Keys.</p>
-  </div>
-</section>
-
-<section id="download">
-  <div class="wrap dl">
-    <div class="dl-main">
-      <h3>Bills2Book for Windows</h3>
-      <p>Windows 10 and 11, 64-bit. Updates install by themselves.</p>
-      <a class="btn btn-p" href="https://github.com/asimbabu-star/hisaabbook-releases/releases/latest/download/Bills2Book-Setup.exe">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM11.5 4.4L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
-        Download for Windows
-      </a>
-      <ol>
-        <li>Open the downloaded Bills2Book-Setup file.</li>
-        <li>If Windows shows “Windows protected your PC”, click More info, then Run anyway.</li>
-        <li>Make your company – the trial starts by itself.</li>
-      </ol>
-    </div>
-    <div class="trial">
-      <h3>Free for 30 days</h3>
-      <ul>
-        <li>Every feature open during the trial</li>
-        <li>Up to 2 companies</li>
-        <li>Your books stay safe after the trial ends</li>
-        <li>Help from our office team</li>
-      </ul>
-      <p class="phone">Android app: coming back soon.</p>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="alt">
-  <div class="wrap">
-    <div class="head">
-      <h2>Talk to us</h2>
-      <p>For a demo, a licence or help with the software.</p>
-    </div>
-    <div class="contact">
-      <div><h3>E-mail</h3><p><a href="mailto:support@bills2book.in">support@bills2book.in</a></p></div>
-      <div><h3>Office</h3><p>TANDA COMMUNICATION AND MOBILE SERVICES, First Floor, Pani Ki Tanki, Zubair Chauraha, Tanda, Ambedkar Nagar – 224190</p></div>
-    </div>
-  </div>
-</section>
-</main>
-
 <footer>
-  <div class="wrap">
-    <div class="foot">
-      <span>© 2026 Bills2Book · TANDA COMMUNICATION AND MOBILE SERVICES · Designed by M. Asim Ansari (Advocate)</span>
-      <span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="refund.html">Refund Policy</a></span>
-    </div>
-    <p class="tm">Old data import reads XML / Excel files exported from Tally / TallyPrime, BUSY and Marg. These names are trademarks of their respective owners and are used only to say which file formats Bills2Book can import. Bills2Book is not connected with them.</p>
-    <p class="tm">Legal or intellectual property (copyright / trademark) notices: please write first to <a href="mailto:support@bills2book.in">support@bills2book.in</a> – we reply and correct quickly.</p>
-  </div>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms &amp; License</a>
+  <a href="refund.html">Refund Policy</a>
+  <p style="margin-top:8px">© Bills2Book</p>
 </footer>
-
-<script src="site.js"></script>
 </body>
 </html>
