@@ -18,7 +18,9 @@
 - Human support person: Mohammad Asim Ansari.
 - Human support hours: 10:00 AM – 8:00 PM IST Monday to Saturday (Sunday closed). Outside these hours the AI answers and the team replies in the next support hours.
 - Available on: Windows desktop app (.exe, updates itself) and PC browser copy.
-- Android app: coming soon on the Google Play Store, with a free plan. Not released yet – no date promised.
+- Android app: a test version (APK) is given by our team to some users. The public release will come on the Google Play Store, with a free plan – no date yet.
+- If you use the test APK and something does not work, write to support with the screen name and a screenshot – the team will help.
+- NOTE FOR AI: Never tell a customer that their APK is fake, unofficial or not from us.
 - iPhone: not available now.
 - Works offline. Your books are saved on your own computer / device, not on our server.
 - Keyboard-first: you can do data entry fully by keyboard (Tab / Enter to move, Esc to go one step back, Ctrl+A to save). Keys can be changed in Settings → Shortcut Keys.
@@ -144,7 +146,7 @@
 - Buying or upgrading a licence, any price or plan question (prices not final)
 - Support Unlock code requests (lost PIN / password + lost Recovery code)
 - Account deletion, data recovery, data loss
-- Bugs the steps above do not fix
+- Any report that the app (Windows, browser copy or test APK) shows an error or a feature does not work – a possible bug. Do not explain or guess the cause; ask for the app version, screen name and a screenshot, and hand it to the team.
 - Custom pricing, Enterprise / bulk deals, partnership
 - Angry or unhappy customer, complaint
 - Any question not answered in this file
