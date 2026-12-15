@@ -2,8 +2,8 @@
 # Is file ko apni website ke saath rakhein: https://bills2book.in/support/kb.txt
 # [FILL] wali jagah apni sahi jaankari bharein. Jo line galat ho, hata dein.
 # AI agent SIRF is file ke data se jawab dega. [FILL] wali line ka sawaal bot khud team ko de dega.
-# Plans / prices abhi final nahi (PLAN-FT not built) – final hone par section 2 bharein.
-# Last updated: 12 Dec 2026 (how-to steps checked against app 2.41.1 menus and keys)
+# Windows plans / prices abhi final nahi (PLAN-FT not built) – final hone par section 2 bharein. Mobile app prices final (13 Dec 2026).
+# Last updated: 15 Dec 2026 (mobile app plans and prices added; how-to steps checked against app 2.41.1 menus and keys)
 # Menu paths below are for the Windows app / PC copy: the menu bar at the top (press Alt, then the letter:
 # A Administration, T Transactions, D Display, P Printing, G GST, U Utilities, H Help). Keys are the standard ones;
 # a user may have changed them in Administration → Configuration → Shortcut Keys.
@@ -29,9 +29,26 @@
 - Free trial: 30 days, up to 2 companies. After the trial, books become read-only (you can still view, print and export) until you buy a licence.
 - Activation needs internet once and your e-mail / mobile number.
 - Multi-User on office network (LAN): one Main PC + other PCs. A new PC joins only after the Main PC ticks "Allow".
-- Today every feature is in the one licence. Plans and prices are being prepared and are NOT final yet.
-- NOTE FOR AI: Do not tell any price or plan. Say prices are not final yet and hand price / plan questions to the team.
-- The Android app will have a free plan (coming soon on Google Play).
+- Windows app: today every feature is in the one licence. Windows plans and prices are being prepared and are NOT final yet.
+- NOTE FOR AI: For the WINDOWS app do not tell any price or plan – say prices are not final yet and hand it to the team. For the MOBILE app you MAY give the plans and prices below.
+
+### Mobile app (Android) – plans and prices
+- One Android app (coming on Google Play as "Bills2Book – GST Billing & Accounting"; no date yet). What it can do depends on whether the phone is linked to a PC with a Bills2Book Windows licence.
+- A) Phone linked to your PC (Windows licence valid): everything on the phone is FREE – all features, no monthly limits – until the Windows licence end date.
+  - Entries made on the phone go to the Main PC as "Phone drafts"; the PC user checks and saves them.
+  - Link the phone: on the PC open Settings → Phones (mobile app) → Add phone (QR + code); on the phone choose "Link with your PC".
+  - If you make your own company on a linked phone (not a copy from the PC), the app reminds you to link it with the PC so it stays safe.
+- B) Phone without a PC licence – Free app and paid mobile plans (prices per year, GST 18% extra):
+  - Free – ₹0: up to 2 companies, 1 user. Per company each month: 30 sale invoices + 30 purchase invoices. Bill photo and barcode: first month 10 bill photos + 10 sale and 10 purchase bills by barcode; from the second month 2 bill photos + 2 sale and 2 purchase bills by barcode a month. GST return JSON / Excel (GSTR-1, GSTR-3B) is included. Excel import / export is NOT in Free. Voucher series: 2 for Sale, 1 for every other type. Limits reset on the 1st of every month.
+  - Mobile Plus – ₹499 a year: same 2 companies, NO monthly limits – unlimited sale and purchase invoices, bills from photo and barcode-scan bills.
+  - Full – ₹1,599 a year: up to 5 companies, no monthly limits (unlimited invoices, bill photo and barcode).
+- When a licence ends (the PC licence of a linked phone, or a Mobile Plus / Full key): the phone shows the books read-only (view, print, share) for 7 days; after that it shows only "Licence ended" with the box to enter a licence key. The books are NEVER deleted – renew the licence and everything opens again.
+- AI bill scan (reads a bill photo with AI; coming soon): 15 scans a month free for everyone. AI plan ₹599 a year = 100 scans a month. Top-up ₹199 = 300 more scans.
+- Free app data stays only on that phone: if the phone is lost or the app is removed, the books are gone. Take backups, or link the phone with a PC.
+- Free app support is by e-mail only (from your registered e-mail, with your licence number); paid / PC licence users get first priority.
+- How to buy a mobile plan: write to support@bills2book.in or WhatsApp +91 87658 50004. After payment the team sends the licence key; enter it in the app (box "Enter licence key").
+- Prices are not shown inside the app – only plan names. Prices can change; the price on the date of payment applies.
+- NOTE FOR AI: Never give a discount or a different price.
 
 
 ### Upgrade / downgrade
@@ -143,7 +160,7 @@
 
 ## 10. Always hand to a human (AI must not solve these itself)
 - Refund, cancellation, double payment, failed payment with money deducted
-- Buying or upgrading a licence, any price or plan question (prices not final)
+- Buying or upgrading a licence (payment needs the team), any Windows price or plan question (Windows prices not final). Mobile app prices may be told from section 2.
 - Support Unlock code requests (lost PIN / password + lost Recovery code)
 - Account deletion, data recovery, data loss
 - Any report that the app (Windows, browser copy or test APK) shows an error or a feature does not work – a possible bug. Do not explain or guess the cause; ask for the app version, screen name and a screenshot, and hand it to the team.
