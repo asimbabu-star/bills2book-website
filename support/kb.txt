@@ -3,7 +3,7 @@
 # [FILL] wali jagah apni sahi jaankari bharein. Jo line galat ho, hata dein.
 # AI agent SIRF is file ke data se jawab dega. [FILL] wali line ka sawaal bot khud team ko de dega.
 # Windows plans / prices abhi final nahi (PLAN-FT not built) – final hone par section 2 bharein. Mobile app prices final (13 Dec 2026).
-# Last updated: 15 Dec 2026 (mobile app plans and prices added; how-to steps checked against app 2.41.1 menus and keys)
+# Last updated: 16 Dec 2026 (WhatsApp / multi-user / printer / opening balance steps added; Windows prices not final; how-to steps checked against app 2.41.1 menus and keys)
 # Menu paths below are for the Windows app / PC copy: the menu bar at the top (press Alt, then the letter:
 # A Administration, T Transactions, D Display, P Printing, G GST, U Utilities, H Help). Keys are the standard ones;
 # a user may have changed them in Administration → Configuration → Shortcut Keys.
@@ -151,11 +151,40 @@
   3. PC browser copy: allow pop-ups and downloads for Bills2Book in Chrome / Edge (address bar icon on the right).
   4. Use Print and choose "Microsoft Print to PDF" as the printer to save a PDF.
   5. Still not working: send support the invoice number, app version (Help → About & Licences) and a screenshot.
-- WhatsApp share not working: on a computer WhatsApp cannot take the file by itself – the PDF is downloaded and the chat opens; press 📎 in WhatsApp and attach the downloaded PDF. When the party (ledger) has a mobile number saved, that customer's chat opens. [FILL – more steps]
+- WhatsApp share not working: on a computer WhatsApp cannot take the file by itself – the PDF is downloaded and the chat opens; press 📎 in WhatsApp and attach the downloaded PDF. When the party (ledger) has a mobile number saved, that customer's chat opens.
+  If WhatsApp does not open or asks for login:
+  1. Open Chrome and log in to WhatsApp Web (web.whatsapp.com) with the business owner's WhatsApp: scan the QR from the phone (WhatsApp → Linked devices → Link a device). Keep this Chrome login on.
+  2. Check the party (ledger) has a correct 10-digit mobile number saved.
+  3. Allow pop-ups for Bills2Book in Chrome / Edge, then try WhatsApp share again.
+  4. Press 📎 in the opened chat and attach the downloaded PDF from the Downloads folder.
+  5. Still not working: send support (WhatsApp +91 87658 50004) the invoice number, app version (Help → About & Licences) and a screenshot.
 - Trial balance difference equal to the opening stock: make the Proprietor Capital opening that much more Cr.
 - Negative stock: a purchase entry or the item's opening stock is missing.
 - Import skipped some entries: the preview lists why; correct the file and import again (Clear Data first if needed).
-- Other PC cannot connect to Main PC (Multi-User): check both PCs are on the same office network, the Main PC has ticked "Allow" for this PC, and Windows Firewall allows Bills2Book on the Main PC. [FILL – more steps]
+- Other PC cannot connect to Main PC (Multi-User): check both PCs are on the same office network, the Main PC has ticked "Allow" for this PC, and Windows Firewall allows Bills2Book on the Main PC.
+  More steps for the other PC:
+  1. Keep the Main PC switched on with Bills2Book open. Use LAN cable or the same Wi-Fi on both PCs; do not use a VPN or guest Wi-Fi.
+  2. On the other PC, link it to the Main PC in the Multi-User screen and wait for the Main PC to tick "Allow".
+  3. Windows Firewall on the Main PC: when Windows asks, tick Private networks and press Allow access. Network type of the office network should be "Private".
+  4. Close and open Bills2Book on both PCs once, then try again.
+  5. Test: make one sale bill on the other PC and check it is visible on the Main PC (and the reverse). If this test passes, the connection is fine.
+  6. Still not working: send support a screenshot of the error, the app version (Help → About & Licences) on both PCs and the Windows version.
+- Printer is connected in Windows but the app cannot print:
+  1. Check in Windows Settings → Printers & scanners that the printer shows Ready (not Offline). If Offline, switch the printer on, check cable / Wi-Fi and use "Printer status / Open queue → Printer menu → untick Use Printer Offline".
+  2. Print a test page from Windows (printer → Printer properties → Print Test Page). If this fails, the problem is the printer or its driver – reinstall the printer driver from the printer company's site.
+  3. In the Bills2Book print box choose your printer by name (not "Microsoft Print to PDF" or "Save as PDF"). Setting the printer as Default in Windows also helps.
+  4. Paper size must match the bill design: A4 / A5 for normal printers, Thermal 80 mm design for a thermal printer (Administration → Configuration → Invoice Design).
+  5. Clear stuck jobs: in the printer queue cancel all documents. If still stuck, restart the "Print Spooler" service (Windows + R → services.msc → Print Spooler → Restart) or restart the PC.
+  6. PC browser copy: allow pop-ups for Bills2Book in Chrome / Edge, and choose the printer in the Chrome print box.
+  7. Temporary way: use Print and choose "Microsoft Print to PDF", then print that PDF from the PDF reader.
+  8. Still not working: send support the printer model, app version (Help → About & Licences) and a screenshot of the print box / error.
+- Opening balance does not match (Trial Balance opening Dr and Cr totals differ):
+  1. Check every ledger opening is on the right side: customers (Sundry Debtors), cash, bank, stock, assets = Dr; suppliers (Sundry Creditors), loans, capital, bank overdraft = Cr.
+  2. Check no ledger opening is entered twice (for example once in the ledger and again by import or an opening entry).
+  3. Check the closing balances of last year equal the opening balances of this year for each ledger.
+  4. If the difference is equal to the opening stock, make the Proprietor Capital opening that much more Cr (see "Trial balance difference equal to the opening stock" above).
+  5. A small difference: look for a missed ledger, a wrong amount or a Dr / Cr swap by checking the difference against ledger openings.
+  6. The difference is only a check of your entries – never change old data you are unsure about; if it still does not match, ask your CA or send support a screenshot of the Trial Balance and the app version.
 - [FILL – add more as customers ask]
 
 ## 10. Always hand to a human (AI must not solve these itself)
