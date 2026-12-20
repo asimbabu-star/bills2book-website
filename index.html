@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; connect-src https://n8n.bills2book.in">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="stylesheet" href="fonts/fonts.css">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -33,7 +33,7 @@ main{flex:1;display:flex;align-items:center;justify-content:center;padding:48px 
 .shots{max-width:1160px;margin:0 auto;padding:8px 24px 56px}
 .shots h2{font-family:var(--head);font-weight:800;font-size:clamp(24px,3vw,32px);text-align:center;margin-bottom:6px}
 .shots .sub{text-align:center;color:var(--muted);margin-bottom:28px;font-size:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px}
 .shot{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(17,26,53,.06)}
 .shot .bar{display:flex;align-items:center;gap:6px;padding:9px 14px;background:var(--paper);border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
 .shot .bar i{width:10px;height:10px;border-radius:50%;background:#cfd6e6;display:block}
@@ -119,5 +119,6 @@ footer a:hover{color:var(--cobalt)}
   <p style="margin-top:8px">© Bills2Book</p>
   <p style="margin-top:4px;font-size:13px">Bills2Book™ and the Bills2Book logo are trademarks of Neelofar (Indian trademark application No. 8165282, pending).</p>
 </footer>
+<script src="chat.js" defer></script>
 </body>
 </html>
