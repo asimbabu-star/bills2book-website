@@ -14,7 +14,7 @@
 - Made in India by M. Asim Ansari (Advocate). Our server is in India (Oracle Cloud, Hyderabad).
 - Website: https://bills2book.in
 - Support email: support@bills2book.in
-- Support phone and WhatsApp (same number): +91 87658 50004.
+- Support phone and WhatsApp (same number): +91 87651 30006.
 - Human support person: Mohammad Asim Ansari.
 - Human support hours: 10:00 AM – 8:00 PM IST Monday to Saturday (Sunday closed). Outside these hours the AI answers and the team replies in the next support hours.
 - Available on: Windows desktop app (.exe, updates itself) and PC browser copy.
@@ -46,7 +46,7 @@
 - AI bill scan (reads a bill photo with AI; coming soon): 15 scans a month free for everyone. AI plan ₹599 a year = 100 scans a month. Top-up ₹199 = 300 more scans.
 - Free app data stays only on that phone: if the phone is lost or the app is removed, the books are gone. Take backups, or link the phone with a PC.
 - Free app support is by e-mail only (from your registered e-mail, with your licence number); paid / PC licence users get first priority.
-- How to buy a mobile plan: write to support@bills2book.in or WhatsApp +91 87658 50004. After payment the team sends the licence key; enter it in the app (box "Enter licence key").
+- How to buy a mobile plan: write to support@bills2book.in or WhatsApp +91 87651 30006. After payment the team sends the licence key; enter it in the app (box "Enter licence key").
 - Prices are not shown inside the app – only plan names. Prices can change; the price on the date of payment applies.
 - NOTE FOR AI: Never give a discount or a different price.
 
@@ -157,7 +157,7 @@
   2. Check the party (ledger) has a correct 10-digit mobile number saved.
   3. Allow pop-ups for Bills2Book in Chrome / Edge, then try WhatsApp share again.
   4. Press 📎 in the opened chat and attach the downloaded PDF from the Downloads folder.
-  5. Still not working: send support (WhatsApp +91 87658 50004) the invoice number, app version (Help → About & Licences) and a screenshot.
+  5. Still not working: send support (WhatsApp +91 87651 30006) the invoice number, app version (Help → About & Licences) and a screenshot.
 - Trial balance difference equal to the opening stock: make the Proprietor Capital opening that much more Cr.
 - Negative stock: a purchase entry or the item's opening stock is missing.
 - Import skipped some entries: the preview lists why; correct the file and import again (Clear Data first if needed).

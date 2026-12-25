@@ -1,0 +1,209 @@
+# BILLS2BOOK – SUPPORT KNOWLEDGE BASE
+# Is file ko apni website ke saath rakhein: https://bills2book.in/support/kb.txt
+# [FILL] wali jagah apni sahi jaankari bharein. Jo line galat ho, hata dein.
+# AI agent SIRF is file ke data se jawab dega. [FILL] wali line ka sawaal bot khud team ko de dega.
+# Windows plans / prices abhi TEST ke liye (ranges) section 2 mein daale hain – final hone par badlein. Mobile app prices final (13 Dec 2026).
+# Last updated: 15 Dec 2026 (Windows test plans, WhatsApp / multi-user / printer / opening balance steps added; how-to steps checked against app 2.41.1 menus and keys)
+# Menu paths below are for the Windows app / PC copy: the menu bar at the top (press Alt, then the letter:
+# A Administration, T Transactions, D Display, P Printing, G GST, U Utilities, H Help). Keys are the standard ones;
+# a user may have changed them in Administration → Configuration → Shortcut Keys.
+
+## 1. About Bills2Book
+- Bills2Book is a GST billing and accounting app for Indian businesses – traders and manufacturers of every kind.
+- It covers billing, inventory / stock, books of account, GST returns and reports.
+- Made in India by M. Asim Ansari (Advocate). Our server is in India (Oracle Cloud, Hyderabad).
+- Website: https://bills2book.in
+- Support email: support@bills2book.in
+- Support phone and WhatsApp (same number): +91 87651 30006.
+- Human support person: Mohammad Asim Ansari.
+- Human support hours: 10:00 AM – 8:00 PM IST Monday to Saturday (Sunday closed). Outside these hours the AI answers and the team replies in the next support hours.
+- Available on: Windows desktop app (.exe, updates itself) and PC browser copy.
+- Android app: a test version (APK) is given by our team to some users. The public release will come on the Google Play Store, with a free plan – no date yet.
+- If you use the test APK and something does not work, write to support with the screen name and a screenshot – the team will help.
+- NOTE FOR AI: Never tell a customer that their APK is fake, unofficial or not from us.
+- iPhone: not available now.
+- Works offline. Your books are saved on your own computer / device, not on our server.
+- Keyboard-first: you can do data entry fully by keyboard (Tab / Enter to move, Esc to go one step back, Ctrl+A to save). Keys can be changed in Settings → Shortcut Keys.
+
+## 2. Plans and pricing
+- Free trial: 30 days, up to 2 companies. After the trial, books become read-only (you can still view, print and export) until you buy a licence.
+- Activation needs internet once and your e-mail / mobile number.
+- Multi-User on office network (LAN): one Main PC + other PCs. A new PC joins only after the Main PC ticks "Allow".
+- Windows app: plans and prices below are TEST data (price ranges, not final yet – 15 Dec 2026).
+- NOTE FOR AI: For the WINDOWS app you MAY tell the plans and price ranges from the "Windows app – plans and prices (TEST)" list below, and always say that the price is a range, not final, and the exact price is confirmed by the team before payment. For the MOBILE app you MAY give the plans and prices in the mobile list.
+
+### Windows app – plans and prices (TEST – ranges, not final)
+- Starter (Free) – ₹0, for a tiny shop trying billing first. Free for ever, with limits: 1 company, 1 PC. GST sale and purchase bills, A4 / A5 / thermal print, Hindi bill, ledgers and final accounts, auto backup. NO e-way bill, e-invoice or GSTR JSON. A small "Made with Bills2Book" line is printed on bills.
+- Basic (1 PC) – ₹2,999–3,999 a year, or ₹8,999–11,999 one time + 20% a year for updates. For a trader / retailer with one billing PC. Everything in Starter + stock, full GST (GSTR-1 / 3B JSON, e-way bill, e-invoice, 2A / 2B matching), WhatsApp bills and overdue reminders, import from Tally / BUSY / Marg, user rights. Up to 3 companies. Free phone companion (1 phone).
+- Standard (1 PC) – ₹4,999–5,999 a year, or ₹14,999–17,999 one time + 20% a year for updates. For pharma, mobile / electronics, small factory, CA-linked firms. Everything in Basic + batch and expiry with pharma bill and near-expiry report, serial / IMEI with electronics bill, BOM / production, TDS register, fixed assets, bank reconciliation from statement, post-dated cheques, Head Office / Branch file, CA Monthly Pack. Unlimited companies.
+- Multi-User 3 (Main PC + 2) – ₹7,999–9,999 a year, or ₹24,999–29,999 one time + 20% a year for updates. For a shop or office with 3 billing PCs. Everything in Standard on 3 PCs over the office LAN, Multi-User dashboard, Google Drive backup included, 2 phones with the companion app.
+- Multi-User 5 (Main PC + 4) – ₹11,999–14,999 a year, or ₹34,999–39,999 one time + 20% a year for updates. For a distributor / wholesaler office. Everything in Multi-User 3 on 5 PCs, 4 phones with the companion app, priority support.
+- CA / Accountant (coming later) – ₹2,999–4,999 a year. For a CA firm that checks clients' books: opens clients' CA Monthly Packs read-only and makes query files that go back to the client. Partner programme: CAs recommend Bills2Book. Not available yet.
+- [FILL – Windows prices: GST 18% included or extra?]
+- NOTE FOR AI: Do not compare with other companies' software or tell their prices. Never give a discount or a price outside the range. Exact price, one-time vs yearly choice and payment: hand to the team.
+
+### Mobile app (Android) – plans and prices
+- One Android app (coming on Google Play as "Bills2Book – GST Billing & Accounting"; no date yet). What it can do depends on whether the phone is linked to a PC with a Bills2Book Windows licence.
+- A) Phone linked to your PC (Windows licence valid): everything on the phone is FREE – all features, no monthly limits – until the Windows licence end date.
+  - Entries made on the phone go to the Main PC as "Phone drafts"; the PC user checks and saves them.
+  - Link the phone: on the PC open Settings → Phones (mobile app) → Add phone (QR + code); on the phone choose "Link with your PC".
+  - If you make your own company on a linked phone (not a copy from the PC), the app reminds you to link it with the PC so it stays safe.
+- B) Phone without a PC licence – Free app and paid mobile plans (prices per year, GST 18% extra):
+  - Free – ₹0: up to 2 companies, 1 user. Per company each month: 30 sale invoices + 30 purchase invoices. Bill photo and barcode: first month 10 bill photos + 10 sale and 10 purchase bills by barcode; from the second month 2 bill photos + 2 sale and 2 purchase bills by barcode a month. GST return JSON / Excel (GSTR-1, GSTR-3B) is included. Excel import / export is NOT in Free. Voucher series: 2 for Sale, 1 for every other type. Limits reset on the 1st of every month.
+  - Mobile Plus – ₹499 a year: same 2 companies, NO monthly limits – unlimited sale and purchase invoices, bills from photo and barcode-scan bills.
+  - Full – ₹1,599 a year: up to 5 companies, no monthly limits (unlimited invoices, bill photo and barcode).
+  - Mobile Lite (Android) – ₹699–999 a year (price range, not final; GST extra): for a shop with only a phone, or a salesman. Sale, Purchase, Payment, Receipt, party ledger and outstanding, bill PDF on WhatsApp, simple stock. Works alone, or sends "phone drafts" to the PC. [FILL – companies / monthly limits for Mobile Lite, and how it differs from Mobile Plus ₹499 and Full ₹1,599]
+- When a licence ends (the PC licence of a linked phone, or a Mobile Plus / Full key): the phone shows the books read-only (view, print, share) for 7 days; after that it shows only "Licence ended" with the box to enter a licence key. The books are NEVER deleted – renew the licence and everything opens again.
+- AI bill scan (reads a bill photo with AI; coming soon): 15 scans a month free for everyone. AI plan ₹599 a year = 100 scans a month. Top-up ₹199 = 300 more scans.
+- Free app data stays only on that phone: if the phone is lost or the app is removed, the books are gone. Take backups, or link the phone with a PC.
+- Free app support is by e-mail only (from your registered e-mail, with your licence number); paid / PC licence users get first priority.
+- How to buy a mobile plan: write to support@bills2book.in or WhatsApp +91 87651 30006. After payment the team sends the licence key; enter it in the app (box "Enter licence key").
+- Prices are not shown inside the app – only plan names. Prices can change; the price on the date of payment applies.
+- NOTE FOR AI: Never give a discount or a different price.
+
+
+### Upgrade / downgrade
+- How to buy / upgrade: contact support (e-mail or WhatsApp). After payment, the team activates your licence; the app picks it up at its next licence check (or press "Check licence now" in About & Licences).
+- Is data kept after downgrade? Yes. Data is never deleted or locked; old entries stay visible, printable and exportable.
+
+## 3. Payments and refunds
+- Payment methods: UPI for now. The team sends the UPI details – the AI never shares payment details.
+- Refund policy (full text: https://bills2book.in/refund.html): every copy runs as a free 30-day trial first – please check it suits your business before you pay. If you ask for a refund in writing within 1 month from the date of payment, 50% of the licence fee is refunded and the licence ends. After 1 month no refund, except where the law requires it. Refund goes to the same payment method. To ask: write to support@bills2book.in from your registered e-mail / mobile with your name, firm name, licence key or payment receipt and the date of payment.
+- Delivery: Bills2Book is downloaded software; nothing is shipped. The licence key is sent to your registered mobile number or e-mail after payment.
+- Invoice for subscription: hand to the team.
+- NOTE FOR AI: Never promise or approve a refund yourself. Always hand refund requests to the team.
+
+## 4. Account, licence and login
+- Licence details (licence number, plan, expiry): open About & Licences in the app.
+- Forgot company lock PIN or Admin password:
+  1. On the lock screen click "Forgot PIN?" (or "Forgot password?" on the log-in screen).
+  2. Type the Recovery code you saved when you set the PIN, or get a code on the "Owner recovery e-mail" set in Settings → Company lock PIN.
+  3. If the Recovery code is also lost: click "Lost the Recovery code too? Ask Bills2Book support". Copy the Request code and send it to support with proof (GST certificate or PAN of the proprietor / partner). Support sends an Unlock code, valid 7 days, one time only.
+- Add another user / staff: Users & Rights in the app (Admin password needed). Today every feature is in the one licence.
+- Delete account: hand to team.
+- NOTE FOR AI: Never ask for the PIN, password, Recovery code or OTP itself. Only the Request code may be sent to support.
+
+## 5. Invoices (how-to)
+- Create a new invoice (sale bill):
+  1. Press F8 (or menu Transactions → Sales → Sale Create). The date is the last entry date; press F2 to change it (type 5 = 5th of this month, 5-10 = 5 October).
+  2. Party: type part of the customer's name and pick it. For a cash sale choose the Cash ledger. New customer without leaving the bill: Alt+C on the party box.
+  3. Item line: item → quantity → rate. GST % and amount fill by themselves from the item. Enter on GST % of the last line adds the next line; Enter on an empty item line goes to the bottom.
+  4. Bottom: freight / packing, discount, round off, narration (optional), ship-to and transport if needed.
+  5. Ctrl+A saves. Then choose Print, PDF, WhatsApp or Email.
+  - Useful keys in a bill: Ctrl+O old bills of the party (copy a line), Alt+V cost and margin, Alt+N add a line, Ctrl+I insert a line, Ctrl+D delete a line. Purchase bill = F9.
+  - Shop counter with barcode: Counter Bill (POS), Alt+Q.
+- Invoice number series / prefix: menu Administration → Configuration → Voucher Series (prefix e.g. S/, starting number, digits, separate series per branch or year). Change it before the first bill of the year – changing in the middle can make numbers jump.
+- Edit an invoice: menu Transactions → Sales → Sale Alter → choose the bill (type its number, party or amount) → it opens → change → Ctrl+A saves.
+  A bill cannot be changed if its date is locked (Audit Log & Lock), if the user has no right to change it, or after the trial ends without a licence (then it is view-only).
+- Cancel an invoice (keeps the bill number): press Ctrl+K, type the bill number, press Enter → the bill window opens → Cancel bill. The number stays in the books as CANCELLED and all its amounts are removed. This cannot be undone. Only Sale bills and Credit Notes can be cancelled this way.
+  If a receipt is adjusted against the bill, remove that adjustment first. If the bill has an e-Invoice (IRN), also cancel the IRN on the e-Invoice portal within 24 hours.
+- Delete an entry: open it and press Alt+Delete. A deleted bill number can be used again (buttons at the top of a new bill).
+- Share invoice on WhatsApp / email / PDF: press Ctrl+K, type the bill number, Enter → Invoice / PDF. The box has PDF download, Print, WhatsApp (PDF) and Email.
+  After saving a bill the app can also ask "Print / View / WhatsApp / Save only" – switch this on or off in Administration → Configuration → General → After saving a bill.
+  WhatsApp on a computer: the PDF is downloaded and the customer's WhatsApp chat opens – press 📎 in WhatsApp and attach the PDF. On a phone the PDF is shared straight to WhatsApp / WhatsApp Business.
+  The WhatsApp message text: Administration → Configuration → WhatsApp. The e-mail text: Administration → Configuration → Email (the Windows app can send the e-mail itself with the PDF attached).
+- Payment reminder on WhatsApp: open the Outstanding report; each party has a WhatsApp reminder link (your UPI ID is added to the message if saved in the company details).
+- Add logo, signature, bank details, UPI QR on invoice:
+  1. Bank details and UPI ID: menu Administration → Company setup → Company Details → "Bank details (printed on invoice)" and UPI ID (e.g. name@bank) → Save.
+  2. Logo, signature, stamp: menu Administration → Configuration → Invoice Design → "Logos, watermark, signature": Logo (left), Second logo (right), Signature picture (printed above "Authorised Signatory"), Company stamp (a clear photo of the stamp on white paper).
+  3. In the same Invoice Design page, under Show: tick Bank details and "UPI payment QR (amount payable)". The QR carries the bill amount – the customer scans it with any UPI app.
+- Change invoice template / design: menu Administration → Configuration → Invoice Design: Classic, Modern, Compact, Thermal 80 mm, Pharma, Electronics or your own design; colour, bill language, copy label, watermark, extra addresses (branch / godown), up to 8 own fields (e.g. Vehicle no.). Open one sale bill and press Print to see the result.
+
+## 6. GST
+- Add GSTIN and fetch details: type the 15-character GSTIN in the company form, the ledger (party) form or the quick party window (Alt+C in a bill). State, PAN and business type fill at once. For name, address and PIN press Fetch (or Shift+F3 in the GSTIN box):
+  - Windows app: the GST portal captcha shows under the GSTIN box – type the 6 numbers and press Enter (the GST Helper starts by itself with the Windows app).
+  - Copy-paste way (works everywhere): click "Fetch from GST portal", search the GSTIN on the GST site, press Ctrl+A, Ctrl+C there, and paste in Bills2Book.
+  - A red warning shows if the registration is Cancelled or Suspended, or if the GSTIN is already used by another ledger.
+  - Captcha does not show: in the PC browser copy start the GST Helper ("START GST Helper (no window).vbs"), then reload Bills2Book (F5).
+- CGST + SGST is used for sales inside your state (intra-state); IGST for sales to another state (inter-state). The app chooses it from your state and the party's place of supply.
+- HSN / SAC codes: set on each item (Item Create / Item Alter → HSN; "Auto" suggests one). Many items at once: menu Administration → Inventory masters → Item Price & HSN Update. An Item Group can give HSN and GST % to new items by itself. HSN Summary for GSTR-1: menu GST → HSN Summary (Alt+H) – turnover up to ₹5 crore needs 4-digit HSN, above that 6-digit. (Which HSN / rate is right for a product is a question for the CA.)
+- GST returns: GSTR-1 and GSTR-3B JSON download / copy, and GST reports. Today every feature is in the one licence.
+- Download returns from the GST portal: menu GST → Download from GST portal → Download Returns. Two ways:
+  1. "Download without OTP (free)": GSTR-1, GSTR-2A, GSTR-2B and GSTR-3B. Type the GST portal username and password, then the captcha – the user types the captcha every time. The password is NOT saved unless "Remember password" is ticked (then it is kept locked by Windows, on that PC only). The password never goes to the Bills2Book server. Needs the GST Helper (the Windows app starts it by itself).
+  2. "Download with OTP (API)": GST username + OTP through a GSP account – needed for GSTR-1A and the other downloads (8A, IMS, ledgers).
+- E-invoice / e-way bill: yes, supported (needs GST portal / provider setup). Today every feature is in the one licence.
+- GST reports in the app are a help only – check them before filing.
+- NOTE FOR AI: Explain how to use the app's GST features. Do NOT give tax or legal advice (e.g. which GST rate applies to a product). For that, ask the customer to consult their CA.
+
+## 7. Customers, items and stock
+- Add customer / party: menu Administration → Accounts masters → Ledger Create (or Alt+L for the Ledgers screen, then Alt+C). Type the name, choose the group (customers: Sundry Debtors, suppliers: Sundry Creditors), then GSTIN (Fetch fills name, address and state), state, PAN, mobile, credit days and limit, opening balance. Ctrl+A saves. Inside a bill: Alt+C on the party box makes a new party; Alt+Enter changes the chosen one.
+  A ledger with entries cannot be deleted – merge it instead (Utilities → Merge Ledgers / Items).
+- Add item / product: menu Administration → Inventory masters → Item Create (or Alt+I for the Items screen, then Alt+C). Name, unit, HSN, GST %, then rates and opening stock. Ctrl+A saves. Inside a bill: Alt+C on the item box.
+- Stock / inventory tracking: yes (stock reports, production / manufacturing entries). Today every feature is in the one licence.
+- Import data: from BUSY, Tally Prime and Marg exports (Excel / XML), GST Excel / JSON, and bank statements. Import only from files you exported from your own software.
+  - Menu Utilities → Import from Tally / BUSY / Marg (Alt+M). Take a backup first. Choose the file type and the file → check the guessed columns → Check data → read the preview (errors, duplicates, new ledgers / items) → "Yes, import". Nothing is saved before that.
+  - Tally: export List of Accounts (Masters XML) and Day Book (XML) for the year and choose both files together.
+  - Excel templates: menu Utilities → Excel Templates & Export (Alt+X) – download a template, fill it in Excel, import.
+  - Bank statement: menu Transactions → Bank → Bank Reconciliation (Alt+K) → upload the Excel / CSV statement.
+  - Fresh start before importing again: Utilities → Clear Data (fresh import). A backup downloads first; type DELETE to confirm.
+
+## 8. Reports and backup
+- Available reports: sales and purchase registers, ledgers, outstanding, Trial Balance, Profit & Loss, Balance Sheet, stock reports, GST reports. Every report opens in the selected financial year; you can change the dates.
+- Export to Excel / PDF: on any report press Ctrl+E – PDF, Excel, CSV and more. To print or save a PDF without opening the report: menu Printing (Alt, then P) → pick the report → dates → Print or Save PDF. For your CA: Utilities → Import / Export (Alt+Y) – Tally XML or BUSY Excel, month-wise.
+- Data and backup: books are saved on your own PC / device. A company can be locked with a PIN, and data files can be locked with a password.
+  - Backup steps: menu Administration → Company setup → Backup & Data → "Backup download (.json)" (can have a password), or "Backup & send – WhatsApp / Gmail / Drive". Keep backups in two places (PC + pen drive). Home reminds you when no backup was taken for some days.
+  - The Windows app also keeps a copy every day by itself in Documents\Bills2Book Backups\auto (30 days).
+  - Restore: same page → Restore from backup (replace the open company or add it as a new company).
+  - Browser copy: data is inside the browser – clearing browsing data deletes it. Phone app: uninstalling the app deletes it. So take backups.
+
+## 9. Common problems (troubleshooting)
+- App not opening / slow:
+  1. Close Bills2Book fully and open it again. Keep only one Bills2Book window open.
+  2. Restart the computer once.
+  3. Make sure the PC has free disk space (at least 2 GB on C: drive).
+  4. If an antivirus blocks Bills2Book, allow it in the antivirus settings.
+  5. The Windows app updates itself. Keep internet on for a few minutes, then close and reopen the app to get the newest version.
+  6. PC browser copy: use Chrome or Edge. Do NOT clear browsing data / history – your books in the browser copy are stored there.
+  7. Never delete or reinstall Windows to fix this, and never delete the Bills2Book data folder.
+  8. Still not working: send support your app version (Help → About & Licences), a screenshot of the error, and the Windows version.
+- Invoice PDF not downloading:
+  1. Check your Downloads folder – the PDF may already be saved there.
+  2. Try again after closing other programs that may have the same PDF file open.
+  3. PC browser copy: allow pop-ups and downloads for Bills2Book in Chrome / Edge (address bar icon on the right).
+  4. Use Print and choose "Microsoft Print to PDF" as the printer to save a PDF.
+  5. Still not working: send support the invoice number, app version (Help → About & Licences) and a screenshot.
+- WhatsApp share not working: on a computer WhatsApp cannot take the file by itself – the PDF is downloaded and the chat opens; press 📎 in WhatsApp and attach the downloaded PDF. When the party (ledger) has a mobile number saved, that customer's chat opens.
+  If WhatsApp does not open or asks for login:
+  1. Open Chrome and log in to WhatsApp Web (web.whatsapp.com) with the business owner's WhatsApp: scan the QR from the phone (WhatsApp → Linked devices → Link a device). Keep this Chrome login on.
+  2. Check the party (ledger) has a correct 10-digit mobile number saved.
+  3. Allow pop-ups for Bills2Book in Chrome / Edge, then try WhatsApp share again.
+  4. Press 📎 in the opened chat and attach the downloaded PDF from the Downloads folder.
+  5. Still not working: send support (WhatsApp +91 87651 30006) the invoice number, app version (Help → About & Licences) and a screenshot.
+- Trial balance difference equal to the opening stock: make the Proprietor Capital opening that much more Cr.
+- Negative stock: a purchase entry or the item's opening stock is missing.
+- Import skipped some entries: the preview lists why; correct the file and import again (Clear Data first if needed).
+- Other PC cannot connect to Main PC (Multi-User): check both PCs are on the same office network, the Main PC has ticked "Allow" for this PC, and Windows Firewall allows Bills2Book on the Main PC.
+  More steps for the other PC:
+  1. Keep the Main PC switched on with Bills2Book open. Use LAN cable or the same Wi-Fi on both PCs; do not use a VPN or guest Wi-Fi.
+  2. On the other PC, link it to the Main PC in the Multi-User screen and wait for the Main PC to tick "Allow".
+  3. Windows Firewall on the Main PC: when Windows asks, tick Private networks and press Allow access. Network type of the office network should be "Private".
+  4. Close and open Bills2Book on both PCs once, then try again.
+  5. Test: make one sale bill on the other PC and check it is visible on the Main PC (and the reverse). If this test passes, the connection is fine.
+  6. Still not working: send support a screenshot of the error, the app version (Help → About & Licences) on both PCs and the Windows version.
+- Printer is connected in Windows but the app cannot print:
+  1. Check in Windows Settings → Printers & scanners that the printer shows Ready (not Offline). If Offline, switch the printer on, check cable / Wi-Fi and use "Printer status / Open queue → Printer menu → untick Use Printer Offline".
+  2. Print a test page from Windows (printer → Printer properties → Print Test Page). If this fails, the problem is the printer or its driver – reinstall the printer driver from the printer company's site.
+  3. In the Bills2Book print box choose your printer by name (not "Microsoft Print to PDF" or "Save as PDF"). Setting the printer as Default in Windows also helps.
+  4. Paper size must match the bill design: A4 / A5 for normal printers, Thermal 80 mm design for a thermal printer (Administration → Configuration → Invoice Design).
+  5. Clear stuck jobs: in the printer queue cancel all documents. If still stuck, restart the "Print Spooler" service (Windows + R → services.msc → Print Spooler → Restart) or restart the PC.
+  6. PC browser copy: allow pop-ups for Bills2Book in Chrome / Edge, and choose the printer in the Chrome print box.
+  7. Temporary way: use Print and choose "Microsoft Print to PDF", then print that PDF from the PDF reader.
+  8. Still not working: send support the printer model, app version (Help → About & Licences) and a screenshot of the print box / error.
+- Opening balance does not match (Trial Balance opening Dr and Cr totals differ):
+  1. Check every ledger opening is on the right side: customers (Sundry Debtors), cash, bank, stock, assets = Dr; suppliers (Sundry Creditors), loans, capital, bank overdraft = Cr.
+  2. Check no ledger opening is entered twice (for example once in the ledger and again by import or an opening entry).
+  3. Check the closing balances of last year equal the opening balances of this year for each ledger.
+  4. If the difference is equal to the opening stock, make the Proprietor Capital opening that much more Cr (see "Trial balance difference equal to the opening stock" above).
+  5. A small difference: look for a missed ledger, a wrong amount or a Dr / Cr swap by checking the difference against ledger openings.
+  6. The difference is only a check of your entries – never change old data you are unsure about; if it still does not match, ask your CA or send support a screenshot of the Trial Balance and the app version.
+- [FILL – add more as customers ask]
+
+## 10. Always hand to a human (AI must not solve these itself)
+- Refund, cancellation, double payment, failed payment with money deducted
+- Buying or upgrading a licence (payment needs the team), exact Windows price / one-time vs yearly deal (Windows prices are only ranges for now). Windows ranges and mobile prices may be told from section 2.
+- Support Unlock code requests (lost PIN / password + lost Recovery code)
+- Account deletion, data recovery, data loss
+- Any report that the app (Windows, browser copy or test APK) shows an error or a feature does not work – a possible bug. Do not explain or guess the cause; ask for the app version, screen name and a screenshot, and hand it to the team.
+- Custom pricing, Enterprise / bulk deals, partnership
+- Angry or unhappy customer, complaint
+- Any question not answered in this file
